@@ -1,0 +1,72 @@
+# LeetCode WriteUps & DSA Notes
+
+Kho lưu trữ lời giải, phân tích tư duy và ghi chú ôn tập thuật toán (LeetCode 75, Top Interview 150, NeetCode, Daily Challenge...).
+
+---
+
+## Cấu trúc thư mục (18 nhóm DSA)
+
+| # | Thư mục | Bao gồm các kỹ thuật / chủ đề |
+|---|---|---|
+| 01 | `01-arrays-hashing/` | Array, String, Hash Map / Set, Prefix Sum, Counting |
+| 02 | `02-two-pointers/` | Two Pointers (cùng chiều, ngược chiều) |
+| 03 | `03-sliding-window/` | Fixed & Variable Sliding Window |
+| 04 | `04-stack-queue/` | Stack, Queue, Deque, Monotonic Stack / Queue |
+| 05 | `05-binary-search/` | Binary Search cơ bản & Binary Search on Answer |
+| 06 | `06-linked-list/` | Singly / Doubly Linked List, Fast & Slow Pointers |
+| 07 | `07-trees/` | Binary Tree (DFS/BFS), Binary Search Tree (BST) |
+| 08 | `08-tries/` | Prefix Tree (Trie) |
+| 09 | `09-heap-priority-queue/` | Min/Max Heap, Top-K, Two Heaps |
+| 10 | `10-backtracking/` | Tổ hợp, hoán vị, tập con, cắt tỉa nhánh |
+| 11 | `11-graphs/` | Graph DFS/BFS, Topological Sort, Union-Find (DSU) |
+| 12 | `12-advanced-graphs/` | Dijkstra, Bellman-Ford, Floyd-Warshall, MST |
+| 13 | `13-1d-dynamic-programming/` | Quy hoạch động 1 chiều |
+| 14 | `14-2d-dynamic-programming/` | Quy hoạch động 2 chiều / nhiều chiều |
+| 15 | `15-greedy/` | Thuật toán tham lam |
+| 16 | `16-intervals/` | Merge Intervals, Sweep Line, Non-overlapping Intervals |
+| 17 | `17-math-geometry/` | Số học, ma trận, hình học cơ bản |
+| 18 | `18-bit-manipulation/` | Thao tác bit (`AND`, `OR`, `XOR`, bitmask) |
+
+---
+
+## Quy ước đặt tên file
+
+Đặt tên theo định dạng `<4-chữ-số-bài>-<tên-bài-viết-thường>.md` để luôn sắp xếp đúng thứ tự:
+
+```text
+0001-two-sum.md
+0283-move-zeroes.md
+1768-merge-strings-alternately.md
+```
+
+Khi tạo bài mới, copy nội dung từ [template.md](./template.md).
+
+---
+
+## Bảng quy đổi nhanh từ LeetCode 75
+
+Nếu bạn đang làm theo lộ trình **LeetCode 75**, phân loại bài vào thư mục theo bảng sau:
+
+- `Array / String`, `Prefix Sum`, `Hash Map / Set` → `01-arrays-hashing/`
+- `Two Pointers` → `02-two-pointers/`
+- `Sliding Window` → `03-sliding-window/`
+- `Stack`, `Queue`, `Monotonic Stack` → `04-stack-queue/`
+- `Binary Search` → `05-binary-search/`
+- `Linked List` → `06-linked-list/`
+- `Binary Tree - DFS`, `Binary Tree - BFS`, `Binary Search Tree` → `07-trees/`
+- `Trie` → `08-tries/`
+- `Heap / Priority Queue` → `09-heap-priority-queue/`
+- `Backtracking` → `10-backtracking/`
+- `Graphs - DFS`, `Graphs - BFS` → `11-graphs/`
+- `DP - 1D` → `13-1d-dynamic-programming/`
+- `DP - Multidimensional` → `14-2d-dynamic-programming/`
+- `Intervals` → `16-intervals/`
+- `Bit Manipulation` → `18-bit-manipulation/`
+
+---
+
+## Danh sách bài đã giải
+
+| # | Tên bài | Độ khó | Nhóm DSA | Độ phức tạp | Ghi chú |
+|---|---|---|---|---|---|
+| 0283 | [Move Zeroes](./02-two-pointers/0283-move-zeroes.md) | Easy | Two Pointers | `O(n)` / `O(1)` | *(Ví dụ mẫu — xóa hoặc sửa lại khi viết bài)* |

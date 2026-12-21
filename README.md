@@ -69,4 +69,5 @@ Nếu bạn đang làm theo lộ trình **LeetCode 75**, phân loại bài vào 
 
 | # | Tên bài | Độ khó | Nhóm DSA | Độ phức tạp | Ghi chú |
 |---|---|---|---|---|---|
-| 0283 | [Move Zeroes](./02-two-pointers/0283-move-zeroes.md) | Easy | Two Pointers | `O(n)` / `O(1)` | *(Ví dụ mẫu — xóa hoặc sửa lại khi viết bài)* |
+| 0001 | [Two Sum](./01-arrays-hashing/0001-two-sum.md) | Easy | Arrays & Hashing | `O(n^2)` / `O(1)` | Brute Force (2 vòng lặp) |
+| 0238 | [Product of Array Except Self](./01-arrays-hashing/0238-product-of-array-except-self.md) | Medium | Arrays & Hashing | `O(n)` / `O(1)` | Prefix & Suffix Product |

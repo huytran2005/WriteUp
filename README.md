@@ -71,3 +71,4 @@ Nếu bạn đang làm theo lộ trình **LeetCode 75**, phân loại bài vào 
 |---|---|---|---|---|---|
 | 0001 | [Two Sum](./01-arrays-hashing/0001-two-sum.md) | Easy | Arrays & Hashing | `O(n^2)` / `O(1)` | Brute Force (2 vòng lặp) |
 | 0217 | [Contains Duplicate](./01-arrays-hashing/0217-contains-duplicate.md) | Easy | Arrays & Hashing | `O(n)` / `O(n)` | Dùng `set` so sánh độ dài |
+| 0169 | [Majority Element](./01-arrays-hashing/0169-majority-element.md) | Easy | Arrays & Hashing | `O(n)` / `O(n)` | Dùng Hash Map đếm tần suất |

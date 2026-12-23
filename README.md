@@ -73,3 +73,4 @@ Nếu bạn đang làm theo lộ trình **LeetCode 75**, phân loại bài vào 
 | 0217 | [Contains Duplicate](./01-arrays-hashing/0217-contains-duplicate.md) | Easy | Arrays & Hashing | `O(n)` / `O(n)` | Dùng `set` so sánh độ dài |
 | 0169 | [Majority Element](./01-arrays-hashing/0169-majority-element.md) | Easy | Arrays & Hashing | `O(n)` / `O(n)` | Dùng Hash Map đếm tần suất |
 | 0692 | [Top K Frequent Words](./01-arrays-hashing/0692-top-k-frequent-words.md) | Medium | Arrays & Hashing | `O(n^2)` / `O(n)` | Hash Map + Sắp xếp 2 tiêu chí |
+| 0334 | [Increasing Triplet Subsequence](./15-greedy/0334-increasing-triplet-subsequence.md) | Medium | Greedy | `O(n)` / `O(1)` | Duy trì 2 ngưỡng `first`, `second` |

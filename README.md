@@ -75,3 +75,4 @@ Nếu bạn đang làm theo lộ trình **LeetCode 75**, phân loại bài vào 
 | 0692 | [Top K Frequent Words](./01-arrays-hashing/0692-top-k-frequent-words.md) | Medium | Arrays & Hashing | `O(n^2)` / `O(n)` | Hash Map + Sắp xếp 2 tiêu chí |
 | 0334 | [Increasing Triplet Subsequence](./15-greedy/0334-increasing-triplet-subsequence.md) | Medium | Greedy | `O(n)` / `O(1)` | Duy trì 2 ngưỡng `first`, `second` |
 | 0443 | [String Compression](./01-arrays-hashing/0443-string-compression.md) | Medium | Array / String | `O(n)` / `O(n)` | So sánh hai ký tự kề nhau, lưu kết quả vào mảng `a` |
+| 0283 | [Move Zeroes](./02-two-pointers/0283-move-zeroes.md) | Easy | Two Pointers | `O(n)` / `O(1)` | Đổi chỗ mỗi số khác 0 với phần tử tại `left` |

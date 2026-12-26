@@ -78,3 +78,4 @@ Nếu bạn đang làm theo lộ trình **LeetCode 75**, phân loại bài vào 
 | 0283 | [Move Zeroes](./02-two-pointers/0283-move-zeroes.md) | Easy | Two Pointers | `O(n)` / `O(1)` | Đổi chỗ mỗi số khác 0 với phần tử tại `left` |
 | 0392 | [Is Subsequence](./02-two-pointers/0392-is-subsequence.md) | Easy | Two Pointers | `O(n + m²)` / `O(m)` | Duyệt `t`, ghép các ký tự khớp vào `p` rồi so sánh với `s` |
 | 1732 | [Find the Highest Altitude](./01-arrays-hashing/1732-find-the-highest-altitude.md) | Easy | Prefix Sum | `O(n)` / `O(1)` | Cộng dồn độ cao bằng `temp`, cập nhật `max` |
+| 0011 | [Container With Most Water](./02-two-pointers/0011-container-with-most-water.md) | Medium | Two Pointers | `O(n)` / `O(1)` | Hai con trỏ hai đầu, tính `dien_tich` rồi dịch cột thấp hơn |

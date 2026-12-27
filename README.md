@@ -80,3 +80,4 @@ Nếu bạn đang làm theo lộ trình **LeetCode 75**, phân loại bài vào 
 | 1732 | [Find the Highest Altitude](./01-arrays-hashing/1732-find-the-highest-altitude.md) | Easy | Prefix Sum | `O(n)` / `O(1)` | Cộng dồn độ cao bằng `temp`, cập nhật `max` |
 | 0011 | [Container With Most Water](./02-two-pointers/0011-container-with-most-water.md) | Medium | Two Pointers | `O(n)` / `O(1)` | Hai con trỏ hai đầu, tính `dien_tich` rồi dịch cột thấp hơn |
 | 1679 | [Max Number of K-Sum Pairs](./01-arrays-hashing/1679-max-number-of-k-sum-pairs.md) | Medium | Arrays & Hashing | `O(n)` / `O(n)` | Dùng dict `a` đếm số dư chưa ghép, tìm `need_find = k - nums[i]` |
+| 0643 | [Maximum Average Subarray I](./03-sliding-window/0643-maximum-average-subarray-i.md) | Easy | Sliding Window | `O(n)` / `O(k)` | Fixed Sliding Window: giữ tổng `window` trượt qua mảng rồi chia `float(k)` |

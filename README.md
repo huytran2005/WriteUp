@@ -82,3 +82,4 @@ Nếu bạn đang làm theo lộ trình **LeetCode 75**, phân loại bài vào 
 | 1679 | [Max Number of K-Sum Pairs](./01-arrays-hashing/1679-max-number-of-k-sum-pairs.md) | Medium | Arrays & Hashing | `O(n)` / `O(n)` | Dùng dict `a` đếm số dư chưa ghép, tìm `need_find = k - nums[i]` |
 | 0643 | [Maximum Average Subarray I](./03-sliding-window/0643-maximum-average-subarray-i.md) | Easy | Sliding Window | `O(n)` / `O(k)` | Fixed Sliding Window: giữ tổng `window` trượt qua mảng rồi chia `float(k)` |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](./03-sliding-window/1456-maximum-number-of-vowels-in-a-substring-of-given-length.md) | Medium | Sliding Window | `O(n)` / `O(k)` | Fixed Sliding Window: dùng `set("aeiou")`, đếm `temp` trượt qua `s` và cập nhật `max` |
+| 0724 | [Find Pivot Index](./01-arrays-hashing/0724-find-pivot-index.md) | Easy | Prefix Sum | `O(n)` / `O(1)` | Dùng tổng `a = sum(nums)` và biến cộng dồn `left`, suy ra `right = a - nums[i] - left` |
